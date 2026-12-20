@@ -1,0 +1,3 @@
+<resources>
+    <string name="key_service_desc">Карта тривог: кнопки VOL+ / VOL− змінюють масштаб карти, лише поки застосунок відкритий. Нічого не зчитує й не збирає.</string>
+</resources>
