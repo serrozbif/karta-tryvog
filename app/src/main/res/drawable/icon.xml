@@ -1,7 +1,20 @@
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
     <path android:fillColor="#14181F" android:pathData="M0,0 H108 V108 H0 Z" />
-    <!-- stylised map pin with alert dot -->
-    <path android:fillColor="#E5484D" android:pathData="M54,22 C43,22 35,30 35,41 C35,55 54,78 54,78 C54,78 73,55 73,41 C73,30 65,22 54,22 Z" />
-    <path android:fillColor="#14181F" android:pathData="M54,33 L54,45 M54,52 L54,52" android:strokeColor="#14181F" android:strokeWidth="5" android:strokeLineCap="round" />
+    <group android:translateX="7.22" android:translateY="8.50" android:scaleX="0.18274" android:scaleY="0.18274">
+        <path android:strokeColor="#E5484D" android:strokeWidth="16" android:strokeLineCap="round"
+            android:pathData="M256,52 V92 M118,108 L146,136 M394,108 L366,136 M62,230 H100 M450,230 H412" />
+        <path android:pathData="M150,360 V256 A106,106 0 0 1 362,256 V360 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="0" android:startY="150" android:endX="0" android:endY="360">
+                    <item android:offset="0" android:color="#FF6B6F" />
+                    <item android:offset="1" android:color="#D1323A" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path android:strokeColor="#8CFFFFFF" android:strokeWidth="14" android:strokeLineCap="round"
+            android:pathData="M190,300 V258 A66,66 0 0 1 240,194" />
+        <path android:fillColor="#5C6A80" android:pathData="M126,360 H386 A16,16 0 0 1 402,376 V396 A16,16 0 0 1 386,412 H126 A16,16 0 0 1 110,396 V376 A16,16 0 0 1 126,360 Z" />
+        <path android:fillColor="#3A4556" android:pathData="M98,412 H414 A12,12 0 0 1 426,424 V434 A12,12 0 0 1 414,446 H98 A12,12 0 0 1 86,434 V424 A12,12 0 0 1 98,412 Z" />
+    </group>
 </vector>
